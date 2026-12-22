@@ -42,6 +42,6 @@ tags: ["健康", "大学生活", "LaTeX"]
 
 「RGBは神の規格、CMYKは人間の規格」という、デザイナーの間では定番のユーモアがあります。
 
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">なぜRGBをCMYKに変換してはいけないかと言うと、RGBは神の作ったものであり、CMYKは人が作ったものだからです。 <a href="https://t.co/sMYnmbpqO9">https://t.co/sMYnmbpqO9</a></p>&mdash; 筒田@声音の宴　H-14 (@kinosaki_jack) <a href="https://x.com/kinosaki_jack/status/1959195374708830453?ref_src=twsrc%5Etfw">August 23, 2025</a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script> 
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">なぜRGBをCMYKに変換してはいけないかと言うと、RGBは神の作ったものであり、CMYKは人が作ったものだからです。 <a href="https://t.co/sMYnmbpqO9">https://t.co/sMYnmbpqO9</a></p>&mdash; 筒田@声音の宴　H-14 (@kinosaki_jack) <a href="https://x.com/kinosaki_jack/status/1959195374708830453?ref_src=twsrc%5Etfw">August 23, 2025</a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
 同様に、 **LaTeXが神の道具なのだとしたらWordは人間の道具** なのだと実感しました。今後しばらくはWordでいいかな……

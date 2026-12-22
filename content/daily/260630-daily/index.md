@@ -20,7 +20,7 @@ tags: ["食事/エナドリ", "UniDrop"]
 
 モンスターエナジーの新フレーバー、バッドアップルの発売日だったので、買って飲みました。東方のオタクなので。
 
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">夢見てる♪何も見てない♪ <a href="https://t.co/CXRinHYaUq">pic.twitter.com/CXRinHYaUq</a></p>&mdash; オオタガオ (@otagao_otg) <a href="https://x.com/otagao_otg/status/2071877612558045380?ref_src=twsrc%5Etfw">June 30, 2026</a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script> 
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">夢見てる♪何も見てない♪ <a href="https://t.co/CXRinHYaUq">pic.twitter.com/CXRinHYaUq</a></p>&mdash; オオタガオ (@otagao_otg) <a href="https://x.com/otagao_otg/status/2071877612558045380?ref_src=twsrc%5Etfw">June 30, 2026</a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
 全体的にスッキリした味わいで美味しかったですが、 **個人的にエナドリに求めるフレーバーとは若干違う** なという印象です。今後も東方オタクの集まりがあればネタ枠で持っていくかもしれませんが、単純にエナドリが飲みたくなった時に通常フレーバーを差し置いて選ぶほどの評価はないかもしれない……
 

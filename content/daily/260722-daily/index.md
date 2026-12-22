@@ -14,7 +14,7 @@ tags: ["東方"]
 
 ## 東方以外の雑誌に東方が
 
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">マジでニンドリに紅魔郷載ってるじゃん<a href="https://t.co/7CEuFaGkwz">https://t.co/7CEuFaGkwz</a> <a href="https://t.co/2HgzQgmY9x">pic.twitter.com/2HgzQgmY9x</a></p>&mdash; ふぺふぺ@宮城東方交流会→秩父A10a(8/30)→秋例→紅楼夢 (@FupeFupeHupe) <a href="https://x.com/FupeFupeHupe/status/2079536536530649378?ref_src=twsrc%5Etfw">July 21, 2026</a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script> 
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">マジでニンドリに紅魔郷載ってるじゃん<a href="https://t.co/7CEuFaGkwz">https://t.co/7CEuFaGkwz</a> <a href="https://t.co/2HgzQgmY9x">pic.twitter.com/2HgzQgmY9x</a></p>&mdash; ふぺふぺ@宮城東方交流会→秩父A10a(8/30)→秋例→紅楼夢 (@FupeFupeHupe) <a href="https://x.com/FupeFupeHupe/status/2079536536530649378?ref_src=twsrc%5Etfw">July 21, 2026</a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
 こちらの投稿を見て興味を持ち、イーアスの書店で **Nintendo DREAM** を買いました。表紙の写真を撮って載せようかと一瞬思いましたが、冷静に考えると書影にも著作権が存在するのでやめておきます。
 

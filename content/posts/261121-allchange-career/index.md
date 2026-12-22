@@ -56,7 +56,7 @@ seriesOpened: true
 
 > [!NOTE] 注意
 > 念のため、弊学類を擁護するために書いておくと、いくら知識情報・図書館学類が緩めな学類だといっても適当に履修しているだけでは3年春で単位を取り切ることはできません。
-> 
+>
 > 私は長期休暇に暇を持て余していたので、オンデマで履修できる授業を取りまくり、卒業要件を満たす「他学群の授業科目」で15単位ほど埋めています。
 
 外資系やコンサル系を除き、ほぼ全ての企業は **3年春の間はどれだけ早くとも「夏インターンに向けた選考」しか行われず** 、その選考もガチなものは少ないです。つまり **3年の春学期は「申し込みボタン」を押すだけのフェーズ** なので、3年夏休み突入と同時に単位をおおかた取り終わるような計画で履修を進めれば問題なく就活を進められると思います。
@@ -99,13 +99,14 @@ Twitter（現X）では就活に関する”生の情報”を多数得ること
 - Obsidian本体
 - Kanbanプラグイン
 - （以下はオタク向け）
-	- Git環境
-	- VSCode
-	- LLMの課金プラン
+    - Git環境
+    - VSCode
+    - LLMの課金プラン
 
 #### Obsidianの基礎知識
 
 Obsidianとは、 **Markdown形式で端末内にメモを記録していくアプリ** です。Markdown形式とは、AIがよく言う
+
 ```markdown
 それって、 **本質** です。以下に例示すると、
 
@@ -186,11 +187,12 @@ Vault/
 
 > [!WARNING]
 > 以下はガチでオタク向けです！
-> 
+>
 > 加えて、LLMを使って就活用フォルダにアクセスさせる際は必ず
+>
 > - 「モデルを改善するために入力を学習する」的な設定がオフになっていること
 > - 深刻な個人情報、社外秘として渡された資料がVault内に存在しないこと
-> 
+>
 > を確認してください。 **就職する前からシャドーAIで情報漏洩** なんてやらかしたら洒落になりません。
 
 私はClaude Codeを使って **「Vibe 就活」** も試みました。
@@ -201,6 +203,7 @@ Vault/
 
 {{< accordion mode="collapse" >}}
 {{< accordionItem title="CLAUDE.md" icon="code" open=false >}}
+
 ```markdown
 # 就活アシスタント用 指示
 
@@ -247,11 +250,13 @@ CLAUDE はここで、ES作成・選考管理・面接対策・戦略相談を�
 - `git push` はしない。コミットは `/wrap` の中だけで行う。
 
 ```
+
 {{< /accordionItem >}}
 {{< /accordion >}}
 
 {{< accordion mode="collapse" >}}
 {{< accordionItem title="INDEX.md" icon="code" open=false >}}
+
 ```markdown
 # メモリ索引
 
@@ -278,11 +283,13 @@ Claude は回答前にこの一覧を見て、関係するファイルだけを�
 | `単発イベント等/`         | 特定の企業と1対1で結びつかないようなイベントごとの記録                 |
 
 ```
+
 {{< /accordionItem >}}
 {{< /accordion >}}
 
 {{< accordion mode="collapse" >}}
 {{< accordionItem title=".claude/commands/wrap.md" icon="code" open=false >}}
+
 ```markdown
 ---
 description: セッションの終了処理（メモリ更新・日報追記・コミット）
@@ -308,6 +315,7 @@ description: セッションの終了処理（メモリ更新・日報追記・�
    - `git add -A && git commit -m "wrap: YYYY-MM-DD <一言の要約>"` でコミットする。push はしない。
 
 ```
+
 {{< /accordionItem >}}
 {{< /accordion >}}
 
