@@ -102,3 +102,6 @@ Backup of *.doc*
 
 # Draft Markdown
 *draft*.md
+
+# Node.js (markdownlint)
+node_modules/
