@@ -1,0 +1,12 @@
+{
+  "name": "otagao-blog",
+  "private": true,
+  "scripts": {
+    "lint:md": "markdownlint-cli2 \"content/**/*.md\"",
+    "lint:md:fix": "markdownlint-cli2 --fix \"content/**/*.md\"",
+    "lint:md:changed": "bash scripts/lint-changed-md.sh"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.25.0"
+  }
+}

@@ -1,0 +1,53 @@
+name: markdownlint
+
+on:
+  push:
+    branches: [main]
+    paths: ["content/**/*.md"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: markdownlint-${{ github.ref }}
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # push前のコミットと比較するため全履歴を取得
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: 更新された記事を自動修正
+        id: lint
+        continue-on-error: true # 自動修正できない指摘が残っても、修正分は先にコミットする
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # force push等でpush前のコミットが無い場合は直前のコミットと比較
+          git cat-file -e "$BEFORE^{commit}" 2>/dev/null || BEFORE=HEAD^
+          npm run lint:md:changed -- "$BEFORE"
+
+      - name: 修正をコミット
+        run: |
+          if git diff --quiet -- content; then
+            echo "修正はありません"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "markdownlintによる自動修正" -- content
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+
+      - name: 自動修正できない指摘があれば失敗にする
+        if: steps.lint.outcome == 'failure'
+        run: exit 1
