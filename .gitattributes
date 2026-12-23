@@ -1,0 +1,2 @@
+# Obsidian に合わせ、記事の改行は Windows でも LF に統一する。
+content/**/*.md text eol=lf
